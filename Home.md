@@ -43,5 +43,9 @@ P.S. Press Q to exit the program
 
 _**Running Stuff In Unity**_
 ManagerSystems game object has the GameController script.
+
 CameraSystemENnum can be cahanged to be either the mesh pre process system (which reads in mesh, text files and pngs) or ZED Realtime.
-ZED Realtime is requires the caffe lib to be built if you want the machine learning script to work which have to be triggered from the UI. Currently the only indication that the Machine Learning has finished is that the command line will say ML FINISHED.
+
+ZED Realtime is requires the caffe lib to be built if you want the machine learning script to work which have to be triggered from the UI.
+
+Currently the only indication that the Machine Learning has finished is that the command line will say ML FINISHED.
