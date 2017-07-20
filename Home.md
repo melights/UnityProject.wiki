@@ -8,5 +8,27 @@ There are many hard coded paths which have to be updated to make work on a new m
 
 1. RenderingPlugin/VideoCap.cpp : filename_img and filename_pos
 2. OpenCV for Rendering Plugin : The Visual Studio Project Settings must be changed
+3. ZEDMaterialRaycast.cs : m_pythonExePath, m_pythonFilePath, m_pythonWorkingDir, m_colImageOutputPath, m_matImageOutputPath
+4. ml/infer.py : sys.path.append has hardcoded path to the caffe python folder. You must use this version of infer.py as it expects arguments when called from the command line now
+5. ml : the infer.py still expects the local files to run the full Machine Learning e.g. _iter_50000.caffemodel and deploy.prototext
 
 **Other Dependencies**
+
+When installing and building the caffe system on windows
+
+pip install Pillow
+
+just install the precompiled numpy and scipy from here:
+http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
+
+install 
+
+http://aka.ms/vcpython27
+
+add stdint.h to fix compile issue as vcpython27 doesn't have it
+
+https://stackoverflow.com/questions/44865576/python-scikit-image-install-failing-using-pip
+
+pip install -U scikit-image.
+
+pip install protobuf
