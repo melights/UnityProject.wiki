@@ -36,6 +36,9 @@ pip install -U scikit-image.
 pip install protobuf
 
 **Building ZED_ExportPositionAndFrames**
+
 ZED SDk must be installed
+
 read the README.md in the folder, as it shows how to use CMAKE to build it
+
 P.S. Press Q to exit the program
