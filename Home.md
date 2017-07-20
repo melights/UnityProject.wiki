@@ -14,7 +14,7 @@ There are many hard coded paths which have to be updated to make work on a new m
 
 **Other Dependencies**
 
-When installing and building the caffe system on windows
+_When installing and building the caffe system on windows_
 
 pip install Pillow
 
@@ -32,3 +32,7 @@ https://stackoverflow.com/questions/44865576/python-scikit-image-install-failing
 pip install -U scikit-image.
 
 pip install protobuf
+
+**Building ZED_ExportPositionAndFrames**
+ZED SDk must be installed
+read the README.md in the folder, as it shows how to use CMAKE to build it
