@@ -2,6 +2,8 @@ Welcome to the UnityProject wiki!
 
 General Setup Notes.
 
+
+
 **Hardcoded Paths**
 
 There are many hard coded paths which have to be updated to make work on a new machine
@@ -36,3 +38,4 @@ pip install protobuf
 **Building ZED_ExportPositionAndFrames**
 ZED SDk must be installed
 read the README.md in the folder, as it shows how to use CMAKE to build it
+P.S. Press Q to exit the program
