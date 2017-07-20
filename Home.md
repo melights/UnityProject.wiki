@@ -1,8 +1,6 @@
 Welcome to the UnityProject wiki!
 
-General Setup Notes.
-
-
+**_General Setup Notes._**
 
 **Hardcoded Paths**
 
@@ -42,3 +40,5 @@ ZED SDk must be installed
 read the README.md in the folder, as it shows how to use CMAKE to build it
 
 P.S. Press Q to exit the program
+
+_**h**_
